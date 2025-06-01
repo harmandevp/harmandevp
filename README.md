@@ -22,4 +22,4 @@
 
 ### 📫 **Let’s Connect!**  
 - [LinkedIn](https://www.linkedin.com/in/harman-singh-aa323716/)
-- [Email](mailto:harman.devp.com)
+- [Email](mailto:harman.devp@gmail.com)
