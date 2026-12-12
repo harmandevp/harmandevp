@@ -14,7 +14,7 @@
 
 ### 🛠️ Skills & Technologies
 - **Languages:** PHP, JavaScript
-- **Frameworks:** Laravel, WordPress, Magento, Vue
+- **Frameworks:** Laravel, WordPress, Shopify, Magento, Vue
 - **Databases:** MySQL
 - **Tools:** Git, Postman, Trello, VSCode
 - **Others:** REST APIs, Third-party API Integration, Project Management
