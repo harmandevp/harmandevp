@@ -7,7 +7,7 @@
 
 
 ### 💼 **Past Work**  
-- Over 10+ years of experience in web development.  
+- Over 12+ years of experience in web development.  
 - Specialized in backend development using Laravel - REST APIs, custom admin panels & 3rd party integrations.
 - Proven track record of delivering bug-free code and managing projects efficiently.
 
